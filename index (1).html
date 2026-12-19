@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakthi Power Gym | Build Strength. Shape Your Body.</title>
+  <meta name="description" content="Sakthi Power Gym, Mullakadu, Thoothukudi. Professional training guidance for muscle building, weight loss and strength training.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@700;800&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #0b0b0b;
+      --dark: #171717;
+      --card: #202020;
+      --border: #333333;
+      --gold: #d4af37;
+      --gold-soft: #241a00;
+      --muted: #b8b8b8;
+      --white: #ffffff;
+      --radius: 12px;
+      --font-head: 'Montserrat', Arial, sans-serif;
+      --font-ui: 'Poppins', Arial, sans-serif;
+      --font-body: 'Inter', Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+    .section { padding: 96px 0; border-bottom: 1px solid var(--border); }
+    .section.alt { background: var(--dark); }
+
+    .eyebrow {
+      font-family: var(--font-ui);
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .h2 {
+      font-family: var(--font-head);
+      font-weight: 800;
+      font-size: 36px;
+      line-height: 1.2;
+      text-transform: uppercase;
+      letter-spacing: -0.25px;
+      margin-top: 12px;
+    }
+    .h2 span, .gold { color: var(--gold); }
+    .lead { color: var(--muted); font-size: 16px; margin-top: 16px; max-width: 672px; }
+    .section-head { max-width: 672px; margin-bottom: 48px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 32px;
+      border-radius: 8px;
+      font-family: var(--font-ui);
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: 0.75px;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transition: transform .15s ease, background .2s ease, color .2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-gold { background: var(--gold); color: var(--black); }
+    .btn-gold:hover { background: #e6c24e; }
+    .btn-outline { border: 1px solid var(--gold); color: var(--gold); background: rgba(11,11,11,.8); }
+    .btn-outline:hover { background: var(--gold); color: var(--black); }
+    .btn-block { width: 100%; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--black);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .logo { display: flex; align-items: center; gap: 12px; }
+    .logo-mark {
+      width: 40px; height: 40px;
+      border-radius: 8px;
+      border: 1px solid var(--gold);
+      background: var(--gold-soft);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold);
+      font-size: 20px;
+    }
+    .logo-text {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .logo-text span { color: var(--gold); }
+    .nav-links { display: flex; align-items: center; gap: 24px; }
+    .nav-links a {
+      font-family: var(--font-ui);
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: 0.75px;
+      text-transform: uppercase;
+      color: var(--muted);
+      transition: color .2s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--gold); }
+    .nav-links .btn { padding: 10px 20px; font-size: 15px; color: var(--black); }
+    .nav-links .btn:hover, .nav-links .btn.active { color: var(--black); }
+    .menu-toggle {
+      display: none;
+      width: 42px; height: 42px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 20px;
+      color: var(--gold);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 720px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+    .photo {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      background-color: #1c1c1c;
+      background-image: linear-gradient(135deg, #1f1f1f 0%, #0b0b0b 100%);
+    }
+    .hero .photo { background-image: url('images/hero.jpg'), linear-gradient(135deg, #1f1f1f 0%, #0b0b0b 100%); }
+    .overlay-hero {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, #0b0b0b 0%, rgba(11,11,11,.85) 50%, rgba(11,11,11,.4) 100%);
+    }
+    .hero-content { position: relative; max-width: 672px; display: flex; flex-direction: column; gap: 24px; padding: 144px 0; }
+    .hero h1 {
+      font-family: var(--font-head);
+      font-weight: 800;
+      font-size: 56px;
+      line-height: 1.1;
+      letter-spacing: -0.5px;
+      text-transform: uppercase;
+    }
+    .hero p { color: var(--muted); font-size: 18px; max-width: 700px; }
+    .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; padding-top: 8px; }
+    .location {
+      display: flex; align-items: center; gap: 8px;
+      font-family: var(--font-ui); font-weight: 600; font-size: 13px;
+      letter-spacing: .65px; text-transform: uppercase;
+      color: var(--white); padding-top: 8px;
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .about-image {
+      position: relative;
+      height: 440px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .about-copy { display: flex; flex-direction: column; gap: 24px; }
+    .about-copy p { color: var(--muted); font-size: 16px; }
+    .mission {
+      background: var(--card);
+      border: 1px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 21px;
+      display: flex; flex-wrap: wrap; gap: 6px;
+    }
+    .mission strong {
+      font-family: var(--font-ui); font-weight: 600; font-size: 13px;
+      letter-spacing: .65px; text-transform: uppercase; color: var(--gold);
+    }
+    .mission span { color: var(--white); font-size: 16px; }
+
+    /* Fitness goals */
+    .cards-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .goal-card {
+      position: relative;
+      min-height: 420px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      padding: 25px;
+      background: var(--card);
+      transition: transform .2s ease, border-color .2s ease;
+    }
+    .goal-card:hover { transform: translateY(-4px); border-color: var(--gold); }
+    .goal-card .photo { transition: transform .4s ease; }
+    .goal-card:hover .photo { transform: scale(1.04); }
+    .goal-card .shade {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, #0b0b0b 0%, rgba(11,11,11,.2) 55%, rgba(11,11,11,.75) 100%);
+    }
+    .goal-body { position: relative; display: flex; flex-direction: column; gap: 10px; }
+    .goal-body h3 { font-family: var(--font-head); font-weight: 700; font-size: 20px; text-transform: uppercase; line-height: 1.3; }
+    .goal-body p { color: var(--muted); font-size: 14px; line-height: 1.55; }
+
+    /* Icon badge */
+    .icon {
+      width: 48px; height: 48px;
+      border-radius: 8px;
+      border: 1px solid var(--gold);
+      background: var(--gold-soft);
+      color: var(--gold);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .icon.small { width: 30px; height: 30px; font-size: 16px; }
+
+    /* Why choose us */
+    .cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .feature {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 25px;
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    .feature h3 { font-family: var(--font-head); font-weight: 700; font-size: 20px; text-transform: uppercase; line-height: 1.3; }
+    .feature p { color: var(--muted); font-size: 16px; line-height: 1.6; }
+
+    /* Membership */
+    .plans {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .plan {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 33px;
+      display: flex; flex-direction: column; gap: 24px;
+    }
+    .plan.featured { border: 2px solid var(--gold); padding: 32px; }
+    .plan-label {
+      font-family: var(--font-ui); font-weight: 600; font-size: 13px;
+      letter-spacing: 1.3px; text-transform: uppercase; color: var(--gold);
+    }
+    .plan-price {
+      font-family: var(--font-head); font-weight: 800; font-size: 44px;
+      letter-spacing: -0.5px; line-height: 1.1;
+    }
+    .plan p { color: var(--muted); font-size: 16px; }
+    .plan .btn { margin-top: auto; }
+
+    /* Reviews */
+    .review {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 25px;
+      display: flex; flex-direction: column; gap: 24px;
+    }
+    .stars { color: var(--gold); letter-spacing: 4px; font-size: 16px; }
+    .review blockquote { color: var(--white); font-size: 16px; line-height: 1.6; flex: 1; }
+    .review footer {
+      border-top: 1px solid #262626;
+      padding-top: 17px;
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      font-family: var(--font-ui); font-size: 13px; font-weight: 600;
+    }
+    .review footer span { color: var(--muted); font-weight: 500; font-size: 12px; }
+
+    /* FAQ */
+    .faq { max-width: 896px; margin: 0 auto; }
+    .faq .section-head { margin: 0 auto 40px; text-align: left; }
+    .faq-list { display: flex; flex-direction: column; gap: 12px; }
+    details {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    details[open] { border-color: var(--gold); }
+    summary {
+      list-style: none;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      padding: 20px;
+      font-family: var(--font-ui);
+      font-weight: 600;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: '+';
+      font-size: 24px;
+      color: var(--gold);
+      line-height: 1;
+      transition: transform .2s;
+    }
+    details[open] summary::after { content: '−'; }
+    details p {
+      padding: 0 20px 20px;
+      color: var(--muted);
+      font-size: 16px;
+      border-top: 1px solid #262626;
+      padding-top: 12px;
+    }
+
+    /* Final CTA */
+    .cta {
+      position: relative;
+      padding: 112px 0;
+      text-align: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+    .cta .photo { background-image: url('images/cta.jpg'), linear-gradient(135deg, #1f1f1f 0%, #0b0b0b 100%); }
+    .cta .shade { position: absolute; inset: 0; background: rgba(11,11,11,.8); }
+    .cta-content { position: relative; max-width: 896px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; align-items: center; gap: 24px; }
+    .cta h2 {
+      font-family: var(--font-head); font-weight: 800; font-size: 44px;
+      line-height: 1.15; letter-spacing: -0.5px; text-transform: uppercase;
+    }
+    .cta .tagline {
+      font-family: var(--font-ui); font-weight: 600; font-size: 18px;
+      letter-spacing: .9px; text-transform: uppercase;
+    }
+    .cta p { color: var(--muted); max-width: 656px; }
+    .cta .gold-line {
+      font-family: var(--font-ui); font-weight: 600; font-size: 15px;
+      letter-spacing: .5px; color: var(--gold);
+    }
+    .cta-buttons { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+    .audit-note {
+      font-family: var(--font-ui); font-size: 13px; color: var(--muted);
+    }
+
+    /* Footer */
+    .site-footer { background: var(--dark); border-top: 1px solid var(--border); }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr 1.3fr;
+      gap: 40px;
+      padding: 56px 0;
+    }
+    .footer-brand p { color: var(--muted); font-size: 14px; margin-top: 16px; }
+    .footer-address { display: flex; gap: 8px; align-items: flex-start; color: var(--muted); font-size: 14px; margin-top: 16px; }
+    .footer-col h3 {
+      font-family: var(--font-ui); font-weight: 600; font-size: 13px;
+      letter-spacing: .65px; text-transform: uppercase; color: var(--gold);
+      margin-bottom: 16px;
+    }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col a, .footer-col li { color: var(--muted); font-size: 14px; transition: color .2s; }
+    .footer-col a:hover { color: var(--gold); }
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Modal */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.78);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+    .modal[hidden] { display: none; }
+    .modal-box {
+      width: 100%;
+      max-width: 460px;
+      background: var(--card);
+      border: 1px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 32px;
+      position: relative;
+      max-height: 92vh;
+      overflow-y: auto;
+    }
+    .modal-close {
+      position: absolute; top: 14px; right: 14px;
+      width: 36px; height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 18px;
+    }
+    .modal-close:hover { color: var(--gold); border-color: var(--gold); }
+    .modal h3 {
+      font-family: var(--font-head); font-weight: 800; font-size: 24px;
+      text-transform: uppercase; line-height: 1.25;
+    }
+    .modal .sub { color: var(--muted); font-size: 15px; margin: 10px 0 24px; }
+    .price-tag {
+      display: inline-block;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-family: var(--font-ui);
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: .65px;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+    .field { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+    .field label {
+      font-family: var(--font-ui); font-weight: 600; font-size: 13px;
+      letter-spacing: .5px; text-transform: uppercase; color: var(--muted);
+    }
+    .field input {
+      background: var(--black);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      color: var(--white);
+      font-family: var(--font-body);
+      font-size: 16px;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .field input:focus { border-color: var(--gold); }
+    .field input::placeholder { color: #666; }
+    .form-status {
+      min-height: 22px;
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 12px;
+      text-align: center;
+    }
+    .form-status.error { color: #ff6b6b; }
+    .panel[hidden] { display: none; }
+    .success-box { text-align: center; display: flex; flex-direction: column; gap: 16px; align-items: center; }
+    .success-box .check {
+      width: 64px; height: 64px; border-radius: 50%;
+      background: var(--gold-soft); border: 2px solid var(--gold);
+      color: var(--gold); font-size: 30px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .success-box p { color: var(--muted); font-size: 15px; }
+    .btn[disabled] { opacity: .6; cursor: not-allowed; transform: none; }
+
+    /* Responsive */
+    @media (max-width: 1100px) {
+      .menu-toggle { display: inline-flex; align-items: center; justify-content: center; }
+      .nav-links {
+        position: absolute;
+        top: 80px; left: 0; right: 0;
+        background: var(--black);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 32px 20px;
+        display: none;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 14px 0; border-bottom: 1px solid #222; }
+      .nav-links .btn { margin-top: 14px; border-bottom: none; }
+      .site-header { position: sticky; }
+      .nav { position: relative; }
+      .cards-4 { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 900px) {
+      .about-grid { grid-template-columns: 1fr; }
+      .about-image { height: 340px; }
+      .cards-3 { grid-template-columns: 1fr 1fr; }
+      .plans { grid-template-columns: 1fr; }
+      .plan.featured { order: -1; }
+      .h2 { font-size: 30px; }
+      .hero h1 { font-size: 42px; }
+      .cta h2 { font-size: 34px; }
+    }
+    @media (max-width: 600px) {
+      .container { padding: 0 18px; }
+      .section { padding: 64px 0; }
+      .section-head { margin-bottom: 32px; }
+      .hero { min-height: auto; }
+      .hero-content { padding: 96px 0; gap: 20px; }
+      .hero h1 { font-size: 34px; }
+      .hero p { font-size: 16px; }
+      .hero-buttons .btn, .cta-buttons .btn { width: 100%; }
+      .cards-4, .cards-3 { grid-template-columns: 1fr; }
+      .goal-card { min-height: 340px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .h2 { font-size: 26px; }
+      .cta { padding: 80px 0; }
+      .cta h2 { font-size: 28px; }
+      .logo-text { font-size: 16px; }
+      .modal-box { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SECTION 1: STICKY NAVIGATION BAR -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#home" class="logo" aria-label="Sakthi Power Gym home">
+        <div class="logo-mark">◆</div>
+        <div class="logo-text">Sakthi <span>Power Gym</span></div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#goals">Fitness Goals</a>
+        <a href="#membership">Membership</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="#" class="btn btn-gold" data-open-audit>Join Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- SECTION 2: HERO -->
+    <section class="hero" id="home">
+      <div class="photo" role="img" aria-label="Athlete performing strength training inside Sakthi Power Gym"></div>
+      <div class="overlay-hero"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">Your fitness journey starts here</div>
+          <h1>Build <span class="gold">strength</span>.<br>Shape your <span class="gold">body</span>.<br>Own your journey.</h1>
+          <p>Welcome to Sakthi Power Gym, where determination meets strength. Whether your goal is to build muscle, lose weight, or improve your overall fitness, we provide the right environment and professional guidance to help you move forward.</p>
+          <div class="hero-buttons">
+            <a href="#" class="btn btn-gold" data-open-audit>Join Now</a>
+            <a href="#membership" class="btn btn-outline">Explore Memberships</a>
+          </div>
+          <div class="location">
+            <span class="icon small">⌖</span>
+            Mullakadu, Thoothukudi
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ABOUT THE GYM -->
+    <section class="section alt" id="about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <div class="photo" role="img" aria-label="Professional fitness trainer guiding a gym member at Sakthi Power Gym" style="background-image: url('images/about.jpg'), linear-gradient(135deg, #1f1f1f 0%, #0b0b0b 100%);"></div>
+        </div>
+        <div class="about-copy">
+          <div class="eyebrow">About the gym</div>
+          <h2 class="h2">More than a gym. A place to <span>build yourself</span>.</h2>
+          <p>At Sakthi Power Gym, we believe fitness is not just about lifting weights or changing your appearance. It's about building discipline, improving your health, and developing the confidence to become better every day.</p>
+          <p>We welcome both men and women, from beginners taking their first step into fitness to experienced individuals working towards their next fitness goal.</p>
+          <p>With dedicated training guidance and a motivating workout environment, we're here to support your fitness journey.</p>
+          <div class="mission">
+            <strong>Our mission:</strong>
+            <span>To help every member become stronger, healthier, and more confident through consistent training.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: FITNESS GOALS -->
+    <section class="section" id="goals">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Fitness goals</div>
+          <h2 class="h2">Your goals. Your hard work. Your <span>transformation</span>.</h2>
+          <p class="lead">Every fitness journey is different. Whatever your goal, the right training and consistency can make a difference.</p>
+        </div>
+        <div class="cards-4">
+          <a href="#membership" class="goal-card">
+            <div class="photo" role="img" aria-label="Male athlete lifting dumbbells for muscle building" style="background-image: url('images/goal-muscle.jpg'), linear-gradient(135deg, #2a2a2a 0%, #0b0b0b 100%);"></div>
+            <div class="shade"></div>
+            <div class="goal-body">
+              <div class="icon small">▲</div>
+              <h3>Muscle Building</h3>
+              <p>Work towards a stronger, more muscular physique with focused strength training and consistent workouts.</p>
+            </div>
+          </a>
+          <a href="#membership" class="goal-card">
+            <div class="photo" role="img" aria-label="Woman performing a fitness workout for weight loss" style="background-image: url('images/goal-weight.jpg'), linear-gradient(135deg, #2a2a2a 0%, #0b0b0b 100%);"></div>
+            <div class="shade"></div>
+            <div class="goal-body">
+              <div class="icon small">♨</div>
+              <h3>Weight Loss</h3>
+              <p>Stay active, burn calories, and work towards achieving a healthier body through regular exercise.</p>
+            </div>
+          </a>
+          <a href="#membership" class="goal-card">
+            <div class="photo" role="img" aria-label="Athlete performing barbell strength training" style="background-image: url('images/goal-strength.jpg'), linear-gradient(135deg, #2a2a2a 0%, #0b0b0b 100%);"></div>
+            <div class="shade"></div>
+            <div class="goal-body">
+              <div class="icon small">■</div>
+              <h3>Strength Training</h3>
+              <p>Improve your physical strength, endurance, and workout performance with dedicated training.</p>
+            </div>
+          </a>
+          <a href="#membership" class="goal-card">
+            <div class="photo" role="img" aria-label="Happy male and female gym members working out" style="background-image: url('images/goal-overall.jpg'), linear-gradient(135deg, #2a2a2a 0%, #0b0b0b 100%);"></div>
+            <div class="shade"></div>
+            <div class="goal-body">
+              <div class="icon small">●</div>
+              <h3>Overall Fitness</h3>
+              <p>Build healthier habits, improve your fitness, and make exercise part of your daily lifestyle.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: WHY CHOOSE US -->
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Why choose us?</div>
+          <h2 class="h2">The right place to <span>push your limits</span>.</h2>
+        </div>
+        <div class="cards-3">
+          <article class="feature">
+            <div class="icon">◉</div>
+            <h3>Professional Training Guidance</h3>
+            <p>Get support and guidance from a trainer throughout your fitness journey.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">⚇</div>
+            <h3>Fitness for Everyone</h3>
+            <p>A welcoming workout environment for both men and women.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">⚡</div>
+            <h3>Strength Training</h3>
+            <p>Focus on building strength and improving physical performance.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">▲</div>
+            <h3>Muscle Building Support</h3>
+            <p>Train consistently towards your physique goals.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">↓</div>
+            <h3>Weight Loss Training</h3>
+            <p>Stay committed to your fitness and weight management journey.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">★</div>
+            <h3>Motivating Environment</h3>
+            <p>Stay focused, challenge yourself, and keep progressing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: MEMBERSHIP PLANS -->
+    <section class="section" id="membership">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Membership plans</div>
+          <h2 class="h2">Invest in your fitness. <span>Start today</span>.</h2>
+          <p class="lead">Great results come from consistency. Choose a membership plan that suits your fitness journey and commit to becoming stronger every day.</p>
+        </div>
+        <div class="plans">
+          <article class="plan">
+            <div class="plan-label">1 Month</div>
+            <div class="plan-price">₹500</div>
+            <p>Perfect for getting started with your fitness journey.</p>
+            <a href="#" class="btn btn-outline btn-block" data-open-audit>Choose Plan</a>
+          </article>
+          <article class="plan featured">
+            <div class="plan-label">6 Months</div>
+            <div class="plan-price">₹5,000</div>
+            <p>Give yourself more time to develop strength and healthy habits.</p>
+            <a href="#" class="btn btn-gold btn-block" data-open-audit>Choose Plan</a>
+          </article>
+          <article class="plan">
+            <div class="plan-label">12 Months</div>
+            <div class="plan-price">₹8,000</div>
+            <p>Make fitness a lifestyle and stay committed to your goals.</p>
+            <a href="#" class="btn btn-outline btn-block" data-open-audit>Choose Plan</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: CUSTOMER REVIEWS -->
+    <section class="section alt" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Sample member reviews</div>
+          <h2 class="h2">Their fitness journey. <span>Their experience</span>.</h2>
+        </div>
+        <div class="cards-3">
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"A great place to focus on fitness. I enjoy the workout environment and the guidance provided during training."</blockquote>
+            <footer>Member Name Placeholder <span>Sample Review</span></footer>
+          </figure>
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"I joined to improve my fitness and strength. The atmosphere keeps me motivated to stay consistent with my workouts."</blockquote>
+            <footer>Member Name Placeholder <span>Sample Review</span></footer>
+          </figure>
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"A welcoming place to work out. Good experience for anyone who wants to take fitness seriously."</blockquote>
+            <footer>Member Name Placeholder <span>Sample Review</span></footer>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq">
+        <div class="section-head">
+          <div class="eyebrow">Frequently asked questions</div>
+          <h2 class="h2">Everything you need to know <span>before joining</span>.</h2>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>Where is Sakthi Power Gym located?</summary>
+            <p>Sakthi Power Gym is located near Mullakadu, Thoothukudi. Contact our team for exact directions.</p>
+          </details>
+          <details>
+            <summary>Can both men and women join the gym?</summary>
+            <p>Yes. We welcome both men and women, from complete beginners to experienced athletes.</p>
+          </details>
+          <details>
+            <summary>Is the gym suitable for beginners?</summary>
+            <p>Absolutely. Our trainers guide beginners through their first steps and help build good habits from day one.</p>
+          </details>
+          <details>
+            <summary>Do you provide trainer guidance?</summary>
+            <p>Yes. Professional training guidance is part of our membership, so you get support throughout your journey.</p>
+          </details>
+          <details>
+            <summary>Can I join for weight loss?</summary>
+            <p>Yes. We offer training focused on weight loss alongside regular exercise and healthy habits.</p>
+          </details>
+          <details>
+            <summary>Can I build muscle at Sakthi Power Gym?</summary>
+            <p>Yes. Our strength and muscle building programs are designed to help you gain strength and a stronger physique.</p>
+          </details>
+          <details>
+            <summary>What are the available membership plans?</summary>
+            <p>We offer 1 month (₹500), 6 months (₹5,000) and 12 months (₹8,000) plans.</p>
+          </details>
+          <details>
+            <summary>How can I pay my membership fee?</summary>
+            <p>You can pay through the secure payment link shown after you submit the free audit form, or contact our team.</p>
+          </details>
+          <details>
+            <summary>How do I register?</summary>
+            <p>Click Join Now, fill in your name, email and phone number, and our team will contact you to get started.</p>
+          </details>
+          <details>
+            <summary>Do I need previous gym experience?</summary>
+            <p>No experience is needed. We train members at every level.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: FINAL CTA -->
+    <section class="cta">
+      <div class="photo" role="img" aria-label="Athlete silhouette lifting weights in dramatic golden light"></div>
+      <div class="shade"></div>
+      <div class="cta-content">
+        <div class="eyebrow">Sakthi Power Gym</div>
+        <h2>Stop waiting. <span class="gold">Start building</span>.</h2>
+        <div class="tagline">A stronger you starts with one decision.</div>
+        <p>Every champion starts somewhere. Take that first step, stay consistent, and work towards the body and lifestyle you've always wanted.</p>
+        <div class="gold-line">Your strength. Your discipline. Your transformation.</div>
+        <div class="cta-buttons">
+          <a href="#" class="btn btn-gold" data-open-audit>Join Our Gym Today →</a>
+          <a href="#" class="btn btn-outline" data-open-audit>Free Audit for ₹1</a>
+        </div>
+        <div class="audit-note">Get a personal fitness audit with our trainers for just ₹1.</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SECTION 10: FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-mark">◆</div>
+            <div class="logo-text">Sakthi <span>Power Gym</span></div>
+          </div>
+          <p>Building strength, improving fitness, and inspiring healthier lifestyles.</p>
+          <div class="footer-address">
+            <span>⌖</span>
+            <span>Mullakadu, Thoothukudi, Tamil Nadu</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#goals">Fitness Goals</a></li>
+            <li><a href="#membership">Membership Plans</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Support</h3>
+          <ul>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#" data-open-audit>Join Now</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <ul>
+            <li>Phone: +91 XXXXX XXXXX</li>
+            <li>WhatsApp: +91 XXXXX XXXXX</li>
+            <li><a href="https://maps.google.com/?q=Mullakadu+Thoothukudi" target="_blank" rel="noopener">Google Maps Link</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Instagram</a> · <a href="#" target="_blank" rel="noopener">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Sakthi Power Gym. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <!-- FREE AUDIT FORM (name, email, phone only) -->
+  <div class="modal" id="auditModal" hidden role="dialog" aria-modal="true" aria-labelledby="auditTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="closeAudit" aria-label="Close">✕</button>
+
+      <!-- Form panel -->
+      <div class="panel" id="formPanel">
+        <span class="price-tag">Free audit · ₹1</span>
+        <h3 id="auditTitle">Book your free audit</h3>
+        <p class="sub">Share your details and our team will reach out to plan your training.</p>
+        <form id="auditForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" autocomplete="tel" pattern="[0-9+ ]{10,15}" required>
+          </div>
+          <div class="form-status" id="formStatus"></div>
+          <button type="submit" class="btn btn-gold btn-block" id="submitBtn">Submit &amp; Continue</button>
+        </form>
+      </div>
+
+      <!-- Loading panel -->
+      <div class="panel" id="loadingPanel" hidden>
+        <div class="success-box">
+          <div class="check">…</div>
+          <h3>Saving your details</h3>
+          <p>Please wait a moment.</p>
+        </div>
+      </div>
+
+      <!-- Success panel -->
+      <div class="panel" id="successPanel" hidden>
+        <div class="success-box">
+          <div class="check">✓</div>
+          <h3>Details received</h3>
+          <p>Thanks! Complete the ₹1 payment below to confirm your free audit.</p>
+          <a href="https://payments.cashfree.com/forms/getaudit" class="btn btn-gold btn-block" target="_blank" rel="noopener">Pay ₹1 Now</a>
+        </div>
+      </div>
+
+      <!-- Error panel -->
+      <div class="panel" id="errorPanel" hidden>
+        <div class="success-box">
+          <div class="check" style="color:#ff6b6b;border-color:#ff6b6b;">!</div>
+          <h3>Something went wrong</h3>
+          <p>Please check your connection and try again.</p>
+          <button type="button" class="btn btn-outline btn-block" id="retryBtn">Try Again</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // ---- Configuration ----
+      var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwL78gc1GSr78j0RuJUbjp8-s-BGtDmN6Qj2LDiWck9LgM5J42qowcV2nxLCf9_gS0k/exec";
+
+      // ---- Mobile menu ----
+      var menuToggle = document.getElementById("menuToggle");
+      var navLinks = document.getElementById("navLinks");
+
+      menuToggle.addEventListener("click", function () {
+        var open = navLinks.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(open));
+      });
+
+      navLinks.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          navLinks.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // ---- Audit modal ----
+      var modal = document.getElementById("auditModal");
+      var form = document.getElementById("auditForm");
+      var formStatus = document.getElementById("formStatus");
+      var submitBtn = document.getElementById("submitBtn");
+      var panels = {
+        form: document.getElementById("formPanel"),
+        loading: document.getElementById("loadingPanel"),
+        success: document.getElementById("successPanel"),
+        error: document.getElementById("errorPanel")
+      };
+
+      function showPanel(name) {
+        Object.keys(panels).forEach(function (key) {
+          panels[key].hidden = key !== name;
+        });
+      }
+
+      function openModal(event) {
+        if (event) event.preventDefault();
+        showPanel("form");
+        formStatus.textContent = "";
+        formStatus.classList.remove("error");
+        modal.hidden = false;
+        document.body.style.overflow = "hidden";
+        document.getElementById("name").focus();
+      }
+
+      function closeModal() {
+        modal.hidden = true;
+        document.body.style.overflow = "";
+      }
+
+      function showSuccess() {
+        submitBtn.disabled = false;
+        showPanel("success");
+        form.reset();
+      }
+
+      function showError() {
+        submitBtn.disabled = false;
+        showPanel("error");
+      }
+
+      document.querySelectorAll("[data-open-audit]").forEach(function (el) {
+        el.addEventListener("click", openModal);
+      });
+
+      document.getElementById("closeAudit").addEventListener("click", closeModal);
+
+      modal.addEventListener("click", function (e) {
+        if (e.target === modal) closeModal();
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && !modal.hidden) closeModal();
+      });
+
+      document.getElementById("retryBtn").addEventListener("click", function () {
+        showPanel("form");
+      });
+
+      // ---- Form submit (GET to Apps Script, no-cors) ----
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        var name = document.getElementById("name").value.trim();
+        var email = document.getElementById("email").value.trim();
+        var phone = document.getElementById("phone").value.trim();
+
+        if (!name || !email || !phone) {
+          formStatus.textContent = "Please fill in all fields.";
+          formStatus.classList.add("error");
+          return;
+        }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          formStatus.textContent = "Please enter a valid email address.";
+          formStatus.classList.add("error");
+          return;
+        }
+        if (phone.replace(/\D/g, "").length < 10) {
+          formStatus.textContent = "Please enter a valid phone number.";
+          formStatus.classList.add("error");
+          return;
+        }
+
+        formStatus.textContent = "";
+        formStatus.classList.remove("error");
+        submitBtn.disabled = true;
+        showPanel("loading");
+
+        var url = SCRIPT_URL + "?" + new URLSearchParams({ name: name, email: email, phone: phone });
+
+        fetch(url, { method: "GET", mode: "no-cors" })
+          .then(function () { showSuccess(); })
+          .catch(function () { showError(); });
+      });
+    })();
+  </script>
+</body>
+</html>
